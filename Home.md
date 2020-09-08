@@ -15,7 +15,8 @@ To display your form you need to use **{!! !!}** to display form html without es
 1. Write array of configuration of your form.
 2. Write validation [FormRequest](https://laravel.com/docs/7.x/validation#form-request-validation) or other validation.
 3. Prepare your Eloquent model fillable fields.
-4. Prepare your controller actions (see below).
+4. Prepare routes.
+5. Prepare your controller actions (see below).
 
 Your create action might look like this:
 ```php
