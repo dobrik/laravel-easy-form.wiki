@@ -6,7 +6,7 @@ With this package you can create and customize forms, fill their fields with dat
 Each field is a kind of component like in some reactive JS frameworks, they are encapsulated from outside logic and may be reusable.
 
 ## Easy solutions
-When creating forms, you usually have to do the same actions, create a template for displaying a form, describe inputs, handle validation errors, return old values to forms and fill in data from existing ones. When using this package, you avoid these actions, you just need to describe the configuration of your form and create one template for the output of the html form.
+When creating forms, you usually have to do the same actions, create a template for displaying a form, describe inputs, handle validation errors, return old values to forms and fill data from existing ones. When using this package, you avoid these actions, you just need to describe the configuration of your form and create one template for the output of the html form.
 
 ## Installation
 To install the package, you need to run the command:
@@ -21,6 +21,6 @@ php artisan vendor:publish --provider="\Dobrik\LaravelEasyForm\ServiceProvider"
 
 ## Package concept
 
-For building forms package using Laravel pipelines. 
+For building forms package used Laravel pipelines. 
 Each form element has its own handlers that are defined in the configuration `handlers.php` file, each handler have access to payload. 
 Payload contains `Container`, `Builder`, `Factory`, element configuration, array of form data and `HtmlAbstract` - handled object.
