@@ -14,6 +14,7 @@ templates.php
 
 ### aliases.php
 
+File contains list of aliases for each html object, it need to create html element in form configuration or add plugin to. 
 When creating custom forms or plugins, you will need to add your created class here.
 
 ### config.php
