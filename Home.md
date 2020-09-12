@@ -18,3 +18,9 @@ To publish package templates and default configuration run the command:
 ```shell
 php artisan vendor:publish --provider="\Dobrik\LaravelEasyForm\ServiceProvider"
 ```
+
+## Package concept
+
+For building forms package using Laravel pipelines. 
+Each form element has its own handlers that are defined in the configuration `handlers.php` file, each handler have access to payload. 
+Payload contains `Container`, `Builder`, `Factory`, element configuration, array of form data and `HtmlAbstract` - handled object.
