@@ -93,6 +93,9 @@ As example your page form configuration can looks like:
 As you can see, `page` form configuration contains only `child` key, this key handled by `\Dobrik\LaravelEasyForm\Handlers\ChildHandler`.
 Each array of `child` array is form element, each of them contains `Title` label which be displayed under input, `name` which be placed to input `name` attribute. Type is a key of `aliases.php` `html` key. Additionally type be exploded by `:` and part after be placed as `type`.
 
+You can use bootstrap or some bootstrap admin panels and your form should looks like:
+![First form](https://raw.githubusercontent.com/dobrik/laravel-easy-form/master/docs/content/images/first_form.jpg)
+
 ### Validation
 
 You can create the Form validation object using Laravel documentation (https://laravel.com/docs/7.x/validation#form-request-validation) or other validation. When validation fails and returns user back to your form with old input values, they will be placed into each input automatically by `\Dobrik\LaravelEasyForm\Handlers\OldValueHandler`.
