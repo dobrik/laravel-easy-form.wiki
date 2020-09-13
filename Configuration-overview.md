@@ -83,7 +83,8 @@ return [
 Using in form:
 ```php
 [
-    'type' => 'template'
+    'type' => 'template',
+    'name' => 'save_buttons'
 ]
 ```
 
