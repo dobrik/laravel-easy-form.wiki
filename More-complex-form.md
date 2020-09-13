@@ -122,4 +122,20 @@ class RolesSelectFilter implements FilterInterface
 Keep in mind `$data` array in `apply` filter method contains data only for existing data source. 
 In filter objects you can write more complex logic to display list of values or set any additional data for any input type.
 
+### Using callback
+You can use callback functions to proceed your html element using `callback` element key and callback function as value. All callbacks handled by `Dobrik\LaravelEasyForm\Handlers\CallbackHandler` first argument is `HtmlAbstract` object, second is array of data.
+Example:
+```php
+[
+    'type' => 'select',
+    'title' => 'Role',
+    'name' => 'role_id',
+    'callback' => function(HtmlAbstract $htmlAbstract, array $data) {
+        $htmlAbstract->setValues(Roles::query()->pluck('name', 'id')->toArray());
+    }
+]
+```
+
+You should keep in your mind about configuration caching, with using closure Laravel don't cache configuration. Best way it's using `Filters`.
+
 If you create existing entity form and your data source (Model) contains `role_id` in values list, selected option automatically will have `selected` attribute.
