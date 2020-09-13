@@ -81,6 +81,11 @@ As example your page form configuration can looks like:
                 'title' => 'Description',
                 'type' => 'Textarea',
             ],
+            [
+                'title' => 'Save',
+                'type' => 'Button',
+                'class' => 'btn btn-success'
+            ]
         ]
     ]
 ```
