@@ -58,7 +58,12 @@ This file by default contains configuration forms definition, their structure an
 
 ### handlers.php
 
-This file contains array divided like `defaults.php` to `common` and `types` keys. Each handler implements `Dobrik\LaravelEasyForm\Handlers\HandlerInterface` and each handler object can change html object which handled by them. 
+This file contains array divided like `defaults.php` to `common` and `types` keys. Each handler implements `Dobrik\LaravelEasyForm\Handlers\HandlerInterface`. 
+The list of handlers is determined when building each element. 
+Handlers from the 'common' key are merged with the 'types' key, with checking the instance of the html object and unified. 
+Further handling proceed using the Laravel pipeline. 
+Each handler has access to `Dobrik\LaravelEasyForm\Handlers\Payload\Payload` object, which contains
+`Container`, `Builder`, `Factory`, element configuration, array of form data and `HtmlAbstract` - handled object.
 
 ### templates.php
 Sometimes you need to use the same input, buttons or blocks in same structure. You can define one time your template configuration and reuse them in your form configuration using `template` form element type. As example, form save button in div element:
